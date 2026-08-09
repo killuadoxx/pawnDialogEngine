@@ -97,4 +97,4 @@ qawno/pawncc.exe tests/dialog-engine-test.pwn -otests/dialog-engine-test.amx -i"
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT  see [LICENSE](LICENSE).
